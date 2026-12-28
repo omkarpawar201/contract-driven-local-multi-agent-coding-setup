@@ -1,0 +1,13 @@
+# Python caches
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# Runtime worker logs & status
+logs/*.log
+logs/active_worker.txt
+logs/_bundle_check.mjs
+
+# OS / Editor
+.DS_Store
+Thumbs.db

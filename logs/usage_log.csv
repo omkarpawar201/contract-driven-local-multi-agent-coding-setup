@@ -1,0 +1,9 @@
+task_no,time_start,time_end,role,task_summary,local_model,timeout_or_exit,check_result,orchestrator_notes
+00,2026-12-26T00:12:46,Backend+QA,Smoke test slugify + pytest,llama-cpp/qwen3.5-4b-super-coder,exit 0 (2m16s),3 passed,Self-fixed sys.path and missing import re then stopped cleanly
+01,2026-12-26T00:20:34,Backend,VoxelBuilder engine,llama-cpp/qwen3.5-4b-super-coder,exit 0 (59s),node --check pass,Orchestrator caught index bug -> sent 01b
+01b,2026-12-26T00:21:56,Backend,Fix buildInstancedMesh index,llama-cpp/qwen3.5-4b-super-coder,exit 0 (43s),node --check pass,Clean fix
+02,2026-12-26T00:22:46,Frontend,Three.js scene + OrbitControls,llama-cpp/qwen3.5-4b-super-coder,exit 0 (57s),node --check pass,Clean
+03,2026-12-26T00:24:09,Backend,5-tier pagoda builder,llama-cpp/qwen3.5-4b-super-coder,exit 0 (1m29s),node --check pass,Clean
+04,2026-12-26T00:25:58,Backend,Garden pond bridge sakura trees,llama-cpp/qwen3.5-4b-super-coder,exit 0 (2m08s),node --check pass,Clean
+05,2026-12-26T00:32:21,App,Single-file HTML bundle attempt,llama-cpp/qwen3.5-4b-super-coder,TIMEOUT (150s),partial,Switched to bundle.mjs approach
+05b,2026-12-26T00:35:32,App,Fix bundle.mjs + generate HTML,llama-cpp/qwen3.5-4b-super-coder,exit 0 (1m52s),SYNTAX_OK + 35292 voxels,Verified clean
